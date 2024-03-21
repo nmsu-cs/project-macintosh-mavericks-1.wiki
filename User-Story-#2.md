@@ -1,0 +1,1 @@
+I am a user that wants a unique task app on my computer that makes me want to get my tasks done so it makes completing tasks more fulfilling. 
