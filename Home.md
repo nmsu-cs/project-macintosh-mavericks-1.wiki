@@ -15,7 +15,6 @@ The point system will have an implementation with a second screen in which the u
 
 These items may include but are not limited to, clothing, weapons, armor, buffs, etc. As the project progresses we may add more things, it relies largely on how much time we have to implement other personalization categories. 
 
-A potential feature that may be added if we have the time will be the implementation of a boss battle in which the user will be able to fight a boss with their item equipped character, where if won it will reward you with a certain amount of XP or a limited edition item, which in turn will motivate them to continue to do their daily tasks to gain these rewards. 
 
 ## Technologies Used:
 This application is coded in Java Swing. We use discord for communication and GitHub for our repository of our coding progress. 
