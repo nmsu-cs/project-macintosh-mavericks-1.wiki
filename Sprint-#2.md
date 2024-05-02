@@ -1,1 +1,9 @@
-In Sprint 2, we focused on enhancing the button we created in Sprint 1 by adding a feature that allows users to add their own personalized tasks. This shift from preset tasks like "Make your bed" or "Do your homework" to user-defined tasks tailored to individual needs greatly improved user experience. It also streamlined our development process this sprint, as the task content is now user-generated, reducing the amount of code we needed to write.
+Sprint 2
+
+Goals:
+- Enhance the previously created button by adding functionality that allows users to input and display personalized tasks.
+- Streamline code development by enabling user-generated task input, reducing the need for hardcoded task entries. 
+
+Product Increment:
+- Implement a feature where users can add their own tasks within the GUI.
+- Test and refine the UI to ensure personalized task input and display. 
