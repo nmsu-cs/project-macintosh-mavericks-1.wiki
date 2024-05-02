@@ -7,17 +7,19 @@ We are a group of four motivated individuals creating an application that allows
 Task Quest, the name of our application will help the user complete daily tasks while also adding a bit of fun into the mix! The application shall include a main page in which the user can add and complete tasks where it will grow and shrink in size based on the amount of the task the user wants to complete. In addition to the tasks, there will  be a way to track task progress through an XP point system. The system is based off of each task completed, the more task you complete the more XP you gain, which can be used to purchase in-game items for their in-game character as motivation to continue completing tasks.
 
 ## Key Features:
-The user should be able to add, remove, and complete tasks through the use of buttons which should be easily seen by the user in the application home page.
+Task Management: Users can add, remove, and mark tasks as complete using prominent, user-friendly buttons on the application's home page.
 
-There shall be an implementation of an XP point system in order to keep track of completed tasks and to keep the user motivated to do more tasks and continue using the application.
+XP Point System: The application includes an XP system to track progress and reward users. Completing more tasks results in earning more XP, enhancing the user's motivation.
 
-The point system will have an implementation with a second screen in which the user will be able to use their XP in which they can purchase in-game items to customize their character.
+Character Customization: Users can spend their accumulated XP on a variety of in-game items to personalize their character. This feature will be accessible through a dedicated customization screen. Initial item categories include clothing, weapons, and armor, with potential expansions based on development progress and user feedback.
 
-These items may include but are not limited to, clothing, weapons, armor, buffs, etc. As the project progresses we may add more things, it relies largely on how much time we have to implement other personalization categories. 
+Adaptive Task Display: The main interface will adapt visually to represent the number of active tasks, helping users visualize their workload and progress. 
 
 
 ## Technologies Used:
-This application is coded in Java Swing. We use discord for communication and GitHub for our repository of our coding progress. 
+Programming Language: Java Swing for application development.
+Communication: Discord for team discussions and coordination.
+Version Control and Collaboration: GitHub for managing our codebase and tracking changes 
 
 ## Target Audience:
-Our target audience is anyone in need of motivation to complete daily tasks and create new habits within their daily lives while bringing a sense of joy to it. 
+Task Quest is designed for anyone looking to enhance their productivity and habit formation with a touch of enjoyment. It's ideal for students, professionals, or anyone seeking a more fulfilling and engaging way to manage their daily tasks.
