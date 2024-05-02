@@ -18,7 +18,9 @@ Adaptive Task Display: The main interface will adapt visually to represent the n
 
 ## Technologies Used:
 Programming Language: Java Swing for application development.
+
 Communication: Discord for team discussions and coordination.
+
 Version Control and Collaboration: GitHub for managing our codebase and tracking changes 
 
 ## Target Audience:
